@@ -202,6 +202,13 @@
             display: block;
         }
 
+        .platform-note {
+            max-width: 600px;
+            margin: -18px auto 34px;
+            text-align: center;
+            font-size: 15px;
+        }
+
         .games-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -393,6 +400,7 @@
             <li><a href="#" class="nav-link" data-page="games">Games</a></li>
             <li><a href="#" class="nav-link" data-page="demos">Demos</a></li>
             <li><a href="#" class="nav-link" data-page="tools">Tools</a></li>
+            <li><a href="#" class="nav-link" data-page="platforms">Other platforms</a></li>
             <li><a href="#" class="nav-link" data-page="about">About</a></li>
         </ul>
     </nav>
@@ -588,6 +596,25 @@
                 <img src="images/banner-mybl-level-editor.png" alt="Mystic Balloon Editor">
                 </a>
             </div>
+        </section>
+
+        <section id="platforms" class="content-section">
+            <h1>Other platforms</h1>
+            <p>Our Arduboy games don't only run on the Arduboy. We ported some of them to other systems, from the same original code:</p>
+
+            <div class="game-banner">
+                <a href="https://t-arg.github.io/openWRTgames/">
+                <img src="images/banner-openWRTgames.png" alt="openWRTgames">
+                </a>
+            </div>
+            <p class="platform-note"><strong>openWRTgames</strong> · 10 games that run in the terminal of an OpenWrt router, in colour ASCII art. Log in with SSH, paste one install line and type <code>games</code>.</p>
+
+            <div class="game-banner">
+                <a href="https://t-arg.github.io/PCgames/">
+                <img src="images/banner-PCgames.png" alt="PC games">
+                </a>
+            </div>
+            <p class="platform-note"><strong>PC games</strong> · Windows, macOS, Linux and Raspberry Pi, with the original music and sound effects. Blob Attack is out, more games follow one by one.</p>
         </section>
 
         <section id="about" class="content-section">
